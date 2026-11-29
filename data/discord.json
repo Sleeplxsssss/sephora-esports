@@ -1,8 +1,8 @@
 {
- "updated": 1795985797,
+ "updated": 1795988879,
  "name": "Sephora E-Sports",
  "members": 293,
- "online": 102,
+ "online": 88,
  "boosts": 20,
  "tier": 3,
  "invite": "https://discord.gg/A4JvxzRy6d",
@@ -147,6 +147,20 @@
    "title": "Main Team",
    "members": [
     {
+     "name": "Henry",
+     "role": "Main Team",
+     "role_icon": "https://cdn.discordapp.com/role-icons/1528401313845743787/2d2fda531578e36486d82e4624783030.png?size=64",
+     "color": 15715583,
+     "avatar": "https://cdn.discordapp.com/avatars/1470123941942264071/dc0259cb1460a9bdd5d59bbf97df08d6.png?size=128"
+    },
+    {
+     "name": "𝓜𝓪𝔁",
+     "role": "Main Team",
+     "role_icon": "https://cdn.discordapp.com/role-icons/1528401313845743787/2d2fda531578e36486d82e4624783030.png?size=64",
+     "color": 15715583,
+     "avatar": "https://cdn.discordapp.com/avatars/1514292579586543758/ce1ec54c012b6c6e7acc092ef897c419.png?size=128"
+    },
+    {
      "name": "Cally",
      "role": "Main Team",
      "role_icon": "https://cdn.discordapp.com/role-icons/1528401313845743787/2d2fda531578e36486d82e4624783030.png?size=64",
@@ -159,13 +173,6 @@
      "role_icon": "https://cdn.discordapp.com/role-icons/1528401313845743787/2d2fda531578e36486d82e4624783030.png?size=64",
      "color": 15715583,
      "avatar": "https://cdn.discordapp.com/avatars/1247925835160096769/3834aed06ebd65d5d6ce314921c27bc5.png?size=128"
-    },
-    {
-     "name": "carinoo",
-     "role": "Main Team",
-     "role_icon": "https://cdn.discordapp.com/role-icons/1528401313845743787/2d2fda531578e36486d82e4624783030.png?size=64",
-     "color": 15715583,
-     "avatar": "https://cdn.discordapp.com/avatars/1469006296958242830/4b4ad6d8931a0207c53b689dedfc140a.png?size=128"
     }
    ]
   },
@@ -211,7 +218,15 @@
   },
   {
    "title": "Academy",
-   "members": []
+   "members": [
+    {
+     "name": "🌸 | ASTORICAL.",
+     "role": "Academy",
+     "role_icon": "https://cdn.discordapp.com/role-icons/1528401418707538034/5ba68fd9e3023b0c670d342adcce8957.png?size=64",
+     "color": 12425983,
+     "avatar": "https://cdn.discordapp.com/guilds/1519752198244798754/users/1244443169404358658/avatars/7fe4cbb6ceed23cca452f424184535a7.png?size=128"
+    }
+   ]
   },
   {
    "title": "Kader",
