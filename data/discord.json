@@ -1,7 +1,7 @@
 {
- "updated": 1795973380,
+ "updated": 1795976489,
  "name": "Sephora E-Sports",
- "members": 288,
+ "members": 290,
  "online": 120,
  "boosts": 20,
  "tier": 3,
@@ -72,6 +72,13 @@
      "role_icon": "https://cdn.discordapp.com/role-icons/1520029362420715520/a55d504fddad29e7829c307d8750c68d.png?size=64",
      "color": 6341375,
      "avatar": "https://cdn.discordapp.com/avatars/1197888011459903568/3aee56aa63c5ef819c291465d72f9bef.png?size=128"
+    },
+    {
+     "name": "Blizz",
+     "role": "Moderation",
+     "role_icon": "https://cdn.discordapp.com/role-icons/1520029362420715520/a55d504fddad29e7829c307d8750c68d.png?size=64",
+     "color": 6341375,
+     "avatar": "https://cdn.discordapp.com/avatars/758045621738274866/a_dfa1d1b3eb25b4d80941ddfd309e0362.gif?size=128"
     },
     {
      "name": "Cally",
